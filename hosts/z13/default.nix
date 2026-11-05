@@ -10,6 +10,10 @@
   boot.kernelParams = [
     "ttm.pages_limit=27525120"
     "ttm.page_pool_size=27525120"
+    # Disable eDP Panel Replay (DC_DISABLE_REPLAY): suspected cause of the
+    # random panel blinks, which leave no trace in dmesg. If blinks persist,
+    # try 0x410 (+PSR) then 0xc10 (+IPS).
+    "amdgpu.dcdebugmask=0x400"
   ];
 
   networking = {
