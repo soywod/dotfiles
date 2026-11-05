@@ -492,11 +492,14 @@ in
       "code/charlie/android".checkout = "git clone git@github.com:Charlie-project-35/android android";
       "code/charlie/backend".checkout = "git clone git@github.com:Charlie-project-35/backend backend";
       "code/charlie/book".checkout = "git clone git@github.com:Charlie-project-35/book book";
+      "code/charlie/claude".checkout = "git clone git@github.com:Charlie-project-35/claude claude";
       "code/charlie/ios".checkout = "git clone git@github.com:Charlie-project-35/ios ios";
-      "code/charlie/web-desktop".checkout = "git clone git@github.com:Charlie-project-35/web-desktop web-desktop";
-      "code/charlie/web-mobile".checkout = "git clone git@github.com:Charlie-project-35/web-mobile web-mobile";
+      "code/charlie/web".checkout = "git clone git@github.com:Charlie-project-35/web web";
       "code/moa".checkout = "git clone git@github.com:REDARROW-io/moa moa";
       "code/pimalaya/android".checkout = "git clone git@github.com:pimalaya/android android";
+      "code/pimalaya/assistant".checkout = "git clone git@github.com:pimalaya/assistant assistant";
+      "code/pimalaya/base64-codec".checkout =
+        "git clone git@github.com:pimalaya/base64-codec base64-codec";
       "code/pimalaya/cairn".checkout = "git clone git@github.com:pimalaya/cairn cairn";
       "code/pimalaya/calendula".checkout = "git clone git@github.com:pimalaya/calendula calendula";
       "code/pimalaya/cardamum".checkout = "git clone git@github.com:pimalaya/cardamum cardamum";
@@ -505,23 +508,46 @@ in
       "code/pimalaya/comodoro".checkout = "git clone git@github.com:pimalaya/comodoro comodoro";
       "code/pimalaya/config".checkout = "git clone git@github.com:pimalaya/config config";
       "code/pimalaya/himalaya".checkout = "git clone git@github.com:pimalaya/himalaya himalaya";
-      "code/pimalaya/himalaya-tui".checkout = "git clone git@github.com:pimalaya/himalaya-tui himalaya-tui";
-      "code/pimalaya/himalaya-vim9".checkout = "git clone git@github.com:pimalaya/himalaya-vim9 himalaya-vim9";
+      "code/pimalaya/himalaya-tui".checkout =
+        "git clone git@github.com:pimalaya/himalaya-tui himalaya-tui";
+      "code/pimalaya/himalaya-vim9".checkout =
+        "git clone git@github.com:pimalaya/himalaya-vim9 himalaya-vim9";
       "code/pimalaya/ical".checkout = "git clone git@github.com:pimalaya/ical ical";
+      "code/pimalaya/io-gcal".checkout = "git clone git@github.com:pimalaya/io-gcal io-gcal";
+      "code/pimalaya/io-gmail".checkout = "git clone git@github.com:pimalaya/io-gmail io-gmail";
+      "code/pimalaya/io-gpeople".checkout =
+        "git clone git@github.com:pimalaya/io-gpeople io-gpeople";
+      "code/pimalaya/io-http".checkout = "git clone git@github.com:pimalaya/io-http io-http";
       "code/pimalaya/io-imap".checkout = "git clone git@github.com:pimalaya/io-imap io-imap";
+      "code/pimalaya/io-jmap".checkout = "git clone git@github.com:pimalaya/io-jmap io-jmap";
+      "code/pimalaya/io-msgraph".checkout =
+        "git clone git@github.com:pimalaya/io-msgraph io-msgraph";
+      "code/pimalaya/io-oauth".checkout = "git clone git@github.com:pimalaya/io-oauth io-oauth";
+      "code/pimalaya/io-pim-discovery".checkout =
+        "git clone git@github.com:pimalaya/io-pim-discovery io-pim-discovery";
       "code/pimalaya/io-pimdir".checkout = "git clone git@github.com:pimalaya/io-pimdir io-pimdir";
+      "code/pimalaya/io-proxy".checkout = "git clone git@github.com:pimalaya/io-proxy io-proxy";
       "code/pimalaya/io-sasl".checkout = "git clone git@github.com:pimalaya/io-sasl io-sasl";
       "code/pimalaya/io-smtp".checkout = "git clone git@github.com:pimalaya/io-smtp io-smtp";
+      "code/pimalaya/io-webdav".checkout = "git clone git@github.com:pimalaya/io-webdav io-webdav";
       "code/pimalaya/linux".checkout = "git clone git@github.com:pimalaya/linux linux";
       "code/pimalaya/m2m".checkout = "git clone git@github.com:pimalaya/m2m m2m";
+      "code/pimalaya/mime".checkout = "git clone git@github.com:pimalaya/mime mime";
       "code/pimalaya/neverest".checkout = "git clone git@github.com:pimalaya/neverest neverest";
+      "code/pimalaya/nix".checkout = "git clone git@github.com:pimalaya/nix nix";
       "code/pimalaya/ortie".checkout = "git clone git@github.com:pimalaya/ortie ortie";
       "code/pimalaya/pimdir".checkout = "git clone git@github.com:pimalaya/pimdir pimdir";
+      "code/pimalaya/quoted-printable-codec".checkout =
+        "git clone git@github.com:pimalaya/quoted-printable-codec quoted-printable-codec";
+      "code/pimalaya/simd-cpu".checkout = "git clone git@github.com:pimalaya/simd-cpu simd-cpu";
       "code/pimalaya/sirup".checkout = "git clone git@github.com:pimalaya/sirup sirup";
+      "code/pimalaya/stream".checkout = "git clone git@github.com:pimalaya/stream stream";
       "code/pimalaya/tcal".checkout = "git clone git@github.com:pimalaya/tcal tcal";
       "code/pimalaya/tcard".checkout = "git clone git@github.com:pimalaya/tcard tcard";
+      "code/pimalaya/unfog".checkout = "git clone git@github.com:soywod/unfog unfog";
       "code/pimalaya/vcard".checkout = "git clone git@github.com:pimalaya/vcard vcard";
       "code/pimalaya/websites".checkout = "git clone git@github.com:pimalaya/websites websites";
+      "code/soywod".checkout = "git clone git@github.com:soywod/soywod soywod";
     };
   };
 
