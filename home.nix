@@ -608,8 +608,8 @@ in
       enable = true;
       enableSshSupport = true;
       sshKeys = [ "8480965E6B298EB49B40C4B537FC16E5B6BD5436 0" ];
-      defaultCacheTtl = 1800;
-      defaultCacheTtlSsh = 1800;
+      defaultCacheTtl = 21600;
+      defaultCacheTtlSsh = 21600;
       maxCacheTtl = 28800;
       maxCacheTtlSsh = 28800;
       pinentry.package = pkgs.pinentry-gtk2;
