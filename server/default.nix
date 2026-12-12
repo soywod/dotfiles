@@ -114,6 +114,10 @@ in
       enable = true;
       extraConfigFiles = [ wifiConfig ];
     };
+    # network-online.target waits for the IPv4 lease: with the default "any",
+    # the router's IPv6 address is enough and bitcoind binds its RPC on ::1
+    # only (see bitcoind-main below).
+    dhcpcd.wait = "ipv4";
     nftables.enable = true;
     firewall.extraInputRules = lanOnly "22, 80";
   };
@@ -161,7 +165,8 @@ in
     '';
   };
   # Started before an IPv4 lease, libevent (AI_ADDRCONFIG) refuses to bind
-  # the RPC on 127.0.0.1 and bitcoind keeps running on ::1 only.
+  # the RPC on 127.0.0.1 and bitcoind keeps running on ::1 only: hence
+  # dhcpcd.wait = "ipv4" above, network-online.target alone is not enough.
   systemd.services.bitcoind-main = {
     wants = [
       "tor.service"
